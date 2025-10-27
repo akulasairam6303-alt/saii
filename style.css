@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  padding-top: 80px;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  z-index: 10;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+
+}
+
+.nav-links a:hover {
+  color: #00cc66;
+  transition: color 0.3s ease;
+}
+
+.contact-button {
+  background-color: #00cc66;
+  color: black;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-right: 200px;
+}
+
+.contact-button:hover {
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+  background-color: white;
+  color: #00cc66;
+}
+
+.head1 {
+  color: aquamarine;
+}
+
+.head2 {
+  color: lightcoral;
+}
+
+.head3 {
+  color: bisque;
+}
+
+.back-video {
+  overflow: hidden;
+}
+.back-video video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero-slider {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider {
+  position: relative;
+  height: 100%;
+  display: flex;
+  animation: slideShow 12s infinite;
+  z-index: 1;
+}
+.slide {
+  min-width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 250px;
+  text-align: center;
+  align-items: center;
+  
+  color: white;
+  font-family: sans-serif;
+  font-size: 15px;
+  z-index: 1;
+  margin-bottom: 100px;
+}
+.slide h1,
+.slide h2 {
+  margin: 10px 0;
+  animation: fadeInUp 1.5s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+ @keyframes slideShow {
+  0%   { transform: translateX(0%); }
+  33%  { transform: translateX(0%); }
+  36%  { transform: translateX(-100%); }
+  66%  { transform: translateX(-100%); }
+  69%  { transform: translateX(-200%); }
+  100% { transform: translateX(-200%); }
+}
+.client-carousel {
+  background: #f8f9fa;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  animation: scroll 60s linear infinite;
+  width: calc(200% + 100px);
+}
+
+.carousel-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+
+}
+
+.carousel-slide img {
+  max-height: 60px;
+  max-width: 180px;
+  width: auto;
+  margin: 0 20px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.carousel-slide img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.client-heading {
+  text-align: center;
+  margin: 35px;
+}
+
+.client-heading h2 {
+  font-size: 15px;
+  color: green;
+  font-weight: bold;
+}
+.about-us-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.back-video {
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.back-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-us {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: flex-start; 
+  height: auto;
+  width: 50%;      
+  font-weight: bold;     
+}
+.about-us-head{
+  font-size: 15px;
+  margin-bottom: 16px;
+  color: #00cc66;
+}
+
+.about-us-para{
+  font-size: 15px;
+  line-height: 16px;
+}
